@@ -1,24 +1,31 @@
-import logo from './logo.svg';
-import './App.css';
+import { ThemeProvider } from './context/ThemeContext';
+import Navbar from './components/Navbar';
+import Hero from './components/Hero';
+import About from './components/About';
+import Skills from './components/Skills';
+import FeaturedProjects from './components/FeaturedProjects';
+import ProfessionalWork from './components/ProfessionalWork';
+import Research from './components/Research';
+import Achievements from './components/Achievements';
+import Certifications from './components/Certifications';
+import Contact from './components/Contact';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <ThemeProvider>
+      <div className="bg-gray-50 dark:bg-[#0B0F19] min-h-screen transition-colors duration-300">
+        <Navbar />
+        <Hero />
+        <About />
+        <Skills />
+        <FeaturedProjects />
+        <ProfessionalWork />
+        <Research />
+        <Achievements />
+        <Certifications />
+        <Contact />
+      </div>
+    </ThemeProvider>
   );
 }
 
